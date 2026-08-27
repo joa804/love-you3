@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffb6d5">
+  <title>Love You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-hearts" aria-hidden="true"></div>
+
+  <main class="card">
+    <section id="questionScreen" class="screen">
+      <div class="heart">💗</div>
+      <p class="tiny">A little question for you...</p>
+      <h1>Do you love me very much?</h1>
+      <p class="subtitle">Be honest... 👀💕</p>
+      <p class="music-hint">🎶 Your song will start when you choose YES.</p>
+
+      <div class="buttons">
+        <button id="yesButton" class="btn yes">YES ❤️</button>
+        <button id="noButton" class="btn no">NO 💔</button>
+      </div>
+    </section>
+
+    <section id="loveMessage" class="screen hidden">
+      <div class="heart big">💖</div>
+      <p class="tiny">I knew it! 🥹</p>
+      <h2>I LOVE YOU SO MUCH!</h2>
+      <p class="message">
+        You are one of the most special people in my life.
+        Thank you for being you. ❤️
+      </p>
+      <p class="forever">Forever and always. 💕</p>
+
+      <div class="memory-section">
+        <p class="section-title">Our little memory 📸💕</p>
+        <div class="photo-frame">
+          <img src="photos/memory-01.jpeg" alt="Our memory">
+        </div>
+      </div>
+
+      <div class="music-section">
+        <p class="section-title">Our song 🎶❤️</p>
+        <div class="audio-box">
+          <div class="music-icon">🎵</div>
+          <div>
+            <strong>Bloco dos Apaixonados</strong>
+            <span>Sotam ❤️</span>
+          </div>
+          <audio id="loveSong" controls preload="auto">
+            <source src="music/bloco-dos-apaixonados.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+        <p class="music-note">A nossa música, guardadinha aqui. 💕</p>
+      </div>
+
+      <button id="againButton" class="btn yes">ONE MORE TIME 💞</button>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
